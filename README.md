@@ -1,41 +1,36 @@
-<!-- 1. ASCII-БАНЕР СЛАНТ (LINUX TERMINAL STYLE) -->
 <div align="center">
-<pre>
-  (_)/ /_  ______  ____  ____ (_) | _   __  
-  / / / / / / __ \/ __ `/ ___// / __/  / / 
- / / / /_/ / / / / /_/ / /  / / /_/ /_/ / 
-/_/_/\__,_/_/ /_/\__,_/_/  /_/\__/\__, /  
-                                 /____/
-</pre>
 
-<!-- Анімований статус (Typewriter effect) -->
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=00FF66&center=true&vCenter=true&width=500&lines=Analytics+Engineer;Data+Analyst+%26+Automation+Specialist;Python+(Polars)+%26+SQL;End-to-End+Data+Pipelines" alt="Typing SVG" /></a>
+# Andrii Didenko
+**Analytics Engineer · Data Analyst · Automation Specialist**
+
+Python (Polars / DuckDB) · SQL · Power BI · Google Apps Script
+
 </div>
 
 ---
 
-### 👨‍💻 About Me
+### About Me
 
-Data Analyst with a strong engineering mindset, focused on **End-to-End data solutions** — from raw database extraction to business-grade dashboards.
+Data Analyst with an engineering mindset focused on practical automation, data standardization, and end-to-end reporting workflows — from messy exports to BI-ready tables.
 
-- 📊 **Analytics & Storytelling:** Experienced in relational data modeling, finding anomalies in messy CRM exports, and translating complex data into core business metrics (Revenue, AOV, MoM) via Power BI.
-- ⚡ **Engineering & Automation:** Author of high-throughput data processing tools (>1,000 files/sec with checksum validation) using Python (Polars) and SQL for automated Data Quality & ETL.
-- 🛠 **Main Stack:** Python (Polars/Pandas), SQL, Power BI, GCP, Linux, Data Modeling.
-- 🎯 **Focus:** Proactive, autonomous problem-solving, eliminating manual routine, and building scalable, production-ready data pipelines.
+- **Portfolio & Tender Analytics:** Built a Google Sheets sidebar add-on (Apps Script + HTML) that standardizes multi-lender credit exports into a 22-column schema, cutting manual tender-prep effort by roughly 3x.
+- **ETL & Document Enrichment:** Developed Python utilities (`Polars`, `RapidFuzz`, `ThreadPoolExecutor`) for fuzzy column/document mapping, SHA256 deduplication, and reference-base enrichment ahead of CRM/document migrations.
+- **BI & Prototyping:** Experienced with SQL transformations, `DuckDB`/`Parquet` prototyping, and `Power BI` dashboards.
+- **Approach:** Pragmatic problem-solving, clean schema contracts, reproducible sample fixtures, and eliminating repetitive manual work.
 
-> *"Transforming raw, unstructured chaos into clean, high-performance data streams and actionable insights."*
-
----
-
-### 📚 Currently Learning & Expanding
-
-- 🔭 **Working on:** Fintech analytics.
-- 🤖 **AI & ML Integration:** Exploring Machine Learning predictive modeling with Python and AI API integration for data analytics.
-- ⚙️ **Agile & Project Management:** Mastering Agile/Scrum workflows and task tracking via Jira to streamline team operations.
+> *"Turn inconsistent exports into predictable schemas before building metrics on top of them."*
 
 ---
 
-### 🐍 Contribution Activity
+### Currently Learning & Expanding
+
+- **Fintech & Credit Risk:** Refining portfolio stratification, DPD/risk-flag logic, and auditability for tender reviews.
+- **ERP / Accounting Systems:** Planning to learn **BAS** (Business Automation Software) for accounting data structures, exports, and reconciliation workflows.
+- **Applied AI & Delivery:** Exploring LLM-assisted data workflows and structured Agile/Jira delivery.
+
+---
+
+### Contribution Activity
 
 <div align="center">
   <picture>
@@ -47,22 +42,24 @@ Data Analyst with a strong engineering mindset, focused on **End-to-End data sol
 
 ---
 
-### 🛠 Languages and Tools
+### Languages & Tools
+
+**Core:** Python (`Polars`, `Pandas`, `RapidFuzz`), SQL, DuckDB, Power BI, Google Apps Script, Linux  
+**Databases & Cloud:** PostgreSQL, MySQL, SQLite, Oracle, GCP  
+**Planned / Exploring:** BAS (in progress / learning roadmap)
 
 <p align="left">
-  <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a>
-  <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a>
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a>
-  <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a>
-  <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a>
-  <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a>
+  <a href="https://www.python.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="38" height="38"/></a>
+  <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="PostgreSQL" width="38" height="38"/></a>
+  <a href="https://www.mysql.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="MySQL" width="38" height="38"/></a>
+  <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="38" height="38"/></a>
+  <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="Oracle" width="38" height="38"/></a>
+  <a href="https://www.linux.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="38" height="38"/></a>
 </p>
 
 ---
 
-### 📬 Connect with Me
+### Connect
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/andrew-didenko-7a4333415" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" /></a>
-  <a href="https://www.instagram.com/ilunarity" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="Instagram" height="30" width="40" /></a>
-</p>
+- [LinkedIn](https://www.linkedin.com/in/andrew-didenko-7a4333415)
+- [Instagram](https://www.instagram.com/ilunarity)
