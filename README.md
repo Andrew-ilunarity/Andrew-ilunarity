@@ -23,8 +23,6 @@ Data Analyst with an engineering mindset focused on practical automation, data s
 ---
 
 ### Currently Learning & Expanding
-
-- **Fintech & Credit Risk:** Refining portfolio stratification, DPD/risk-flag logic, and auditability for tender reviews.
 - **ERP / Accounting Systems:** Planning to learn **BAS** (Business Automation Software) for accounting data structures, exports, and reconciliation workflows.
 - **Applied AI & Delivery:** Exploring LLM-assisted data workflows and structured Agile/Jira delivery.
 
